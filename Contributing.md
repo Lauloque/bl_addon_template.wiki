@@ -1,5 +1,3 @@
-# Contributing
-
 This repository is based on Blender 4.2+'s Extension System.
 
 - Addons are manually built using Blender’s CLI  
