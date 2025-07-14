@@ -5,16 +5,6 @@ This repository is based on Blender 4.2+'s Extension System.
 - Addons are manually built using Blender’s CLI  
 - A GitHub workflow is provided to automatically generate new release drafts
 
-## Table of contents:
-
-- [Structure](#structure)
-
-- [Building the Addon](#building-the-addon)
-
-- [Testing](#testing)
-
-- [Releasing on Github](#releasing-on-github)
-
 ---
 
 ## 🧱 Structure
